@@ -1,6 +1,11 @@
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/takumixyz/tiny-checkers-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/takumixyz/tiny-checkers-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 # Tiny Checkers — make.fun entry
 
-A 4,096-byte checkers engine for `tiny-checkers-01-run-20261201`
+A 4,096-byte checkers engine for the make.fun bounty
+[tiny-checkers-01-run-20261201](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 (8x8 English draughts, OpenSpiel dialect). `main.py` is the whole entry:
 a compressed bitboard alpha-beta search.
 
@@ -35,4 +40,4 @@ nodes-32k (1285) in individual games.
 
 - `main.py` 2,812 bytes (cap 4,096); whole tree under the 8,192-byte
   snapshot cap; Python 3.13, standard library only, no network.
-- Not submitted yet — submission only after the owner's explicit approval.
+- Submitted to make.fun on 2026-12-08.
